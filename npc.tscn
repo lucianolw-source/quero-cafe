@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c6pk88soxkym2"]
+
+[ext_resource type="Script" uid="uid://b38wboccbyxvq" path="res://npc.gd" id="1_ideak"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k41lo"]
+size = Vector2(20, 32)
+
+[node name="NPC" type="Area2D" unique_id=1297399382]
+script = ExtResource("1_ideak")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=311719946]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_k41lo")
